@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nexus — Privacy Policy</title>
+<meta name="description" content="How the Nexus Android app handles your notification data.">
+<!--
+  BEFORE PUBLISHING: replace the three highlighted placeholders —
+    alimahmoodrizvi   ali.mahmoodrizvi@gmail.com   01-Dec-2026
+  (search this file for the "[" character — each appears in more than one place). Do not remove anything else.
+-->
+<style>
+  :root {
+    --bg: #ffffff; --fg: #1b1c2b; --muted: #54577a; --line: #d9dbed;
+    --card: #f4f5fb; --accent: #4b4be0; --mark-bg: #fff2b3; --mark-fg: #4a3b00;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0e1020; --fg: #e7e7f3; --muted: #a7a9c4; --line: #2a2e4a;
+      --card: #171a2e; --accent: #8b8cff; --mark-bg: #5a4a00; --mark-fg: #fff2b3;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--bg); color: var(--fg);
+    font: 17px/1.65 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  main { max-width: 46rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+  h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 .25rem; }
+  h2 { font-size: 1.3rem; line-height: 1.3; margin: 2.4rem 0 .6rem; padding-top: .4rem; border-top: 1px solid var(--line); }
+  p, li { margin: .5rem 0; }
+  ul { padding-left: 1.3rem; }
+  a { color: var(--accent); }
+  .meta { color: var(--muted); margin: 0 0 1.5rem; }
+  .summary { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: .4rem 1.25rem 1rem; }
+  .summary h2 { border: 0; margin-top: 1rem; }
+  mark { background: var(--mark-bg); color: var(--mark-fg); padding: 0 .25em; border-radius: 4px; }
+  .scroll { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; min-width: 34rem; font-size: .95rem; }
+  th, td { text-align: left; vertical-align: top; padding: .6rem .7rem; border-bottom: 1px solid var(--line); }
+  th { color: var(--muted); font-weight: 600; }
+  code { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: .9em; background: var(--card); padding: .05em .35em; border-radius: 5px; }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Nexus — Privacy Policy</h1>
+<p class="meta">Last updated: <mark>[DATE]</mark> · Applies to the Nexus app for Android (package <code>com.nexus.app</code>)</p>
+
+<section class="summary" aria-labelledby="short">
+  <h2 id="short">The short version</h2>
+  <ul>
+    <li><strong>Nexus works on your phone.</strong> It reads notifications from the apps <em>you</em> turn on, works out which ones need you, and shows you a summary.</li>
+    <li><strong>Your notifications stay on your phone.</strong> The developer runs no servers and never receives your notifications, your messages, or anything else you do in the app.</li>
+    <li><strong>No ads, no analytics, no trackers, no accounts.</strong> Your data is never sold or used for advertising.</li>
+    <li><strong>One optional exception:</strong> if you turn on <em>Cloud AI</em> (off by default), Nexus sends some notification text to Anthropic's API, using your own API key, after you give separate consent. See <a href="#cloud">section 4</a>.</li>
+    <li><strong>You're in control.</strong> You choose the apps, how long data is kept, and you can delete it or revoke access at any time.</li>
+  </ul>
+</section>
+
+<h2 id="who">1. Who we are</h2>
+<p>Nexus is published by <mark>Ali Mahmood</mark> ("we", "us"). Contact: <mark>ali.mahmoodrizvi@gmail.com</mark>.</p>
+<p>Nexus doesn't replace your messaging apps. It never sends messages for you, and it cannot read anything inside other apps.</p>
+
+<h2 id="what">2. What Nexus accesses and stores on your device</h2>
+<p>After you grant <em>notification access</em> in Android's system settings and choose which apps to monitor, Nexus keeps the following <strong>only on your phone</strong>, in the app's private storage:</p>
+<div class="scroll">
+<table>
+  <thead><tr><th>Data</th><th>What it is</th><th>Why</th></tr></thead>
+  <tbody>
+    <tr><td>Notification content</td><td>For monitored apps only: app name, sender or conversation name, title, text, and time.</td><td>To show, rank, summarize and search your notifications.</td></tr>
+    <tr><td>Analysis results</td><td>The category, importance score and short reasons Nexus assigns to each notification.</td><td>To explain why something needs your attention.</td></tr>
+    <tr><td>Your actions and settings</td><td>Which notifications you marked handled; names you merged into one person; your Focus "always let through" list; your last few searches (up to 8); retention, AI and Do Not Disturb settings; when you last used Catch Me Up.</td><td>To make the app behave the way you set it up.</td></tr>
+    <tr><td>Focus Mode sessions</td><td>When a session started and ends, and how many notifications were held back or let through.</td><td>To run Focus Mode and show its end-of-session summary.</td></tr>
+    <tr><td>Cloud AI key (optional)</td><td>Your own Anthropic API key, only if you add one. Stored with Android's encrypted storage.</td><td>To use Cloud AI.</td></tr>
+  </tbody>
+</table>
+</div>
+<p><strong>Apps you haven't turned on are ignored.</strong> Android delivers every notification to an app with notification access, but Nexus checks which app a notification is from first and, for apps you haven't enabled, does not read its content, store it, or analyze it.</p>
+<p><strong>What Nexus does not access:</strong> your contacts, messages inside other apps, SMS, call history, files, photos, camera, microphone, or location. Nexus does not use Android's Accessibility service and does not try to bypass any app's security or encryption.</p>
+
+<h2 id="keep">3. How long it's kept, and how to delete it</h2>
+<ul>
+  <li><strong>Retention:</strong> 7 days by default. You can choose 24 hours, 7 days or 30 days in <em>Privacy Center</em>. Older notifications are deleted automatically; this cleanup runs about once a day.</li>
+  <li><strong>Dismissing a notification on your phone does not delete Nexus's copy.</strong> It stays until your retention period ends or you delete it.</li>
+  <li><strong>Delete everything</strong> (Privacy Center) permanently deletes all stored notifications, their analysis results and your recent searches. Settings you chose — such as your Focus "always let through" list, merged names and monitored apps — are kept until you change them or uninstall the app.</li>
+  <li><strong>Uninstalling Nexus</strong> removes everything it stored on your phone.</li>
+  <li>Nexus's data is excluded from Android cloud backups and device-to-device transfers.</li>
+</ul>
+
+<h2 id="cloud">4. What leaves your device</h2>
+<p><strong>By default, nothing does.</strong> Classification, summaries, reply suggestions and search answers are all produced on your phone by Nexus's built-in offline engine.</p>
+
+<h3>Optional Cloud AI</h3>
+<p>In <em>AI Settings</em> you can switch to Cloud AI. It is <strong>off by default</strong>, requires your explicit consent when you turn it on, and works only with an API key from your own Anthropic account that you enter yourself. When it's on and you use an AI feature, Nexus sends the following to Anthropic's API (<code>api.anthropic.com</code>) over an encrypted (HTTPS) connection:</p>
+<ul>
+  <li>for ranking: the app name, sender or conversation name, title, text and whether it's a group chat, for the notifications being analyzed;</li>
+  <li>for summaries: the app name, sender name and text of the notifications being summarized;</li>
+  <li>for reply suggestions: the sender name and text of the one notification you're replying to;</li>
+  <li>for search answers: your search words, plus the app name, sender name and text of the matching notifications.</li>
+</ul>
+<p>Nexus does not send your contact list. Whatever name or number appears on a notification from an app you enabled may be included. Nexus does not send messages from apps you haven't turned on.</p>
+<p>Anthropic receives this data under your own account with them and handles it under its own terms and privacy policy, which we don't control: <a href="https://www.anthropic.com/legal/privacy" rel="noopener">Anthropic's Privacy Policy</a>. We never receive a copy. If a Cloud AI request fails, Nexus falls back to the offline engine. <em>Privacy Center</em> shows a live count of messages sent, and you can turn Cloud AI off or remove your key at any time.</p>
+
+<h3>Other things that happen on your device</h3>
+<ul>
+  <li><strong>Copy &amp; open:</strong> when you tap this in the Reply Assistant, Nexus copies the reply you wrote to your clipboard and opens the other app so you can paste and send it yourself. Nexus never sends messages on your behalf and never reads your clipboard.</li>
+  <li><strong>Focus Mode summary:</strong> if you allow it, Nexus posts one notification when a Focus session ends, with counts only (never message text or names).</li>
+  <li><strong>Mute shortcuts and links</strong> simply open Android's settings or your web browser. No data is sent by Nexus.</li>
+</ul>
+
+<h2 id="not">5. What we don't do</h2>
+<ul>
+  <li>We don't sell, rent or share your data, and we don't use it for advertising.</li>
+  <li>We have no analytics, crash-reporting or advertising SDKs in the app.</li>
+  <li>We don't create accounts, profiles or any server-side record of you.</li>
+  <li>We don't use your data to train AI models. We don't have your data.</li>
+</ul>
+
+<h2 id="perms">6. Permissions Nexus asks for</h2>
+<div class="scroll">
+<table>
+  <thead><tr><th>Permission</th><th>Why</th></tr></thead>
+  <tbody>
+    <tr><td>Notification access (a special setting you turn on in Android, not a pop-up)</td><td>The core feature: reading notifications from apps you choose. You can revoke it at any time; Nexus then pauses and says so.</td></tr>
+    <tr><td>Internet</td><td>Used only for the optional Cloud AI feature.</td></tr>
+    <tr><td>Post notifications</td><td>Used only for the end-of-Focus summary. You can decline and everything else still works.</td></tr>
+    <tr><td>Do Not Disturb access</td><td>Used only if you turn on the optional Do Not Disturb pairing in Focus Mode. Declaring it grants nothing; you must switch it on yourself in Android's settings.</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2 id="security">7. Security</h2>
+<p>Your data is kept in Nexus's private app storage, which Android isolates from other apps, and most modern Android phones also encrypt their storage by default. Your Cloud AI key is stored using Android's encrypted storage, and Cloud AI traffic is encrypted in transit. Nexus does <strong>not</strong> add its own extra encryption to the stored notification data, so anyone who can unlock your phone, or who has root or malware-level access to it, could potentially read it. Please keep your phone locked and up to date. No method of storage or transmission is completely secure.</p>
+
+<h2 id="choices">8. Your choices and rights</h2>
+<ul>
+  <li>Choose which apps Nexus monitors (<em>Settings → App integrations</em>), or revoke notification access in Android's settings at any time.</li>
+  <li>Set how long data is kept, or delete everything, in <em>Privacy Center</em>.</li>
+  <li>Turn Cloud AI off or remove your API key in <em>AI Settings</em>. To delete data held by Anthropic, contact Anthropic.</li>
+  <li>Because we don't receive or store your data, there is nothing on our side to access, export or delete. If you believe you have a right under privacy law that you can't exercise through these controls, contact us at the address above and we'll respond.</li>
+</ul>
+
+<h2 id="kids">9. Children</h2>
+<p>Nexus is not directed at children under 13, and we don't knowingly collect any personal information from children. Because we don't collect data at all, there's none to remove.</p>
+
+<h2 id="changes">10. Changes to this policy</h2>
+<p>If we change how Nexus handles data, we'll update this page and the "Last updated" date, and describe significant changes in the app's update notes. We'll ask for your consent again before any new data leaves your device.</p>
+
+<h2 id="contact">11. Contact</h2>
+<p><mark>alimahmoodrizvi</mark> · <mark>ali.mahmoodrizvi@gmail.com</mark></p>
+
+</main>
+</body>
+</html>
